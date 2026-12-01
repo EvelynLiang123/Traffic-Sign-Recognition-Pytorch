@@ -76,10 +76,14 @@ limitations.
 
 ## Development Environment
 
-- PyTorch 1.9.1
-- CPU-based training
-- Anaconda virtual environment
+- Python 3.12.14
+- PyTorch 2.14.0 (CPU)
+- Torchvision 0.29.1
+- Conda environment: torch312
 - Spyder IDE
+
+The original Windows environment configuration is
+provided in `environment.yml`.
 
 ## Dataset and Model
 
